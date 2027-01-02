@@ -1,0 +1,1 @@
+{"name": "Popcorn Farm", "short_name": "Popcorn Farm", "start_url": "./", "scope": "./", "display": "fullscreen", "background_color": "#7ccf5a", "theme_color": "#7ccf5a", "lang": "de", "icons": [{"src": "symbol.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
